@@ -9,3 +9,5 @@ async function GetDataFromApi(){
         }
     }
 }
+
+export default GetDataFromApi;
